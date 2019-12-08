@@ -1,1 +1,0 @@
-![Card](https://drive.google.com/file/d/14FBc2erw2d2oE_62Slf1bQoMQDmjfDis/view?usp=sharing)
